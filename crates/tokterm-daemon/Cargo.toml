@@ -1,0 +1,19 @@
+[package]
+name = "tokterm-daemon"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "tokterm-daemon"
+path = "src/main.rs"
+
+[dependencies]
+tokterm-core = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+anyhow = { workspace = true }
+nix = { workspace = true }
+portable-pty = "0.8"
+uuid = { version = "1", features = ["v4"] }

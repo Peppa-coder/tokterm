@@ -1,0 +1,18 @@
+[package]
+name = "tokterm-client"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "tokterm"
+path = "src/main.rs"
+
+[dependencies]
+tokterm-core = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+anyhow = { workspace = true }
+nix = { workspace = true }
+crossterm = "0.28"
